@@ -1,127 +1,265 @@
+
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <!-- Add your name as the author in the meta tag below -->
-        <meta name="author" content="Gabriel Holmquist">
-        <!-- These meta tags have been included as an example, but left blank because this is all placeholder content and won't be a real site -->
-        <meta name="description" content="">
-        <meta name="keywords" content="">
-        <meta name="robots" content="index,follow">
-        <title>Viewport Activity</title>
-        <!-- Favicon generated on https://favicon.io with a file/SVG from Font Awesome https://fontawesome.com/v5.15/icons/css3-alt?style=brands -->
-        <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-        <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-        <link href="https://res.cloudinary.com/dr6lvwubh/raw/upload/v1581441981/Anicons/anicons-regular.css" rel="stylesheet">
-        <!-- Add a link to your properly named CSS file here -->
-        <link rel="stylesheet" href="styles.css">
-    </head>
-    <body>
-        <header>
-            <h1>Title Heading</h1><span class="icon" aria-hidden="true">O</span>
-            <p>Let's practice media queries, supports queries, viewport, and breakpoints in responsive CSS</p>
-        </header>
-        <main>
-            <section id="one">
-                <span class="icon" aria-hidden="true">M</span><h2>Heading 2 - Section One</h2>
-                <picture>
-                    <source media="(min-width: 1380px)" srcset="https://via.placeholder.com/300x300.png">
-                    <source media="(max-width: 1380px) and (min-width: 620px)" srcset="https://via.placeholder.com/200x200.png">
-                    <source media="(max-width: 620px)" srcset="https://via.placeholder.com/500x150.png">
-                    <img src="https://via.placeholder.com/150x150.png" alt="placeholder">
-                    </picture>
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur sodales ligula in libero. 
-                </p>
-                <p>
-                    Sed dignissim lacinia nunc. Curabitur tortor. Pellentesque nibh. Aenean quam. In scelerisque sem at dolor. Maecenas mattis. Sed convallis tristique sem. Proin ut ligula vel nunc egestas porttitor. Morbi lectus risus, iaculis vel, suscipit quis, luctus non, massa. Fusce ac turpis quis ligula lacinia aliquet. Mauris ipsum. Nulla metus metus, ullamcorper vel, tincidunt sed, euismod in, nibh. Quisque volutpat condimentum velit. 
-                </p>
-                <p>
-                    Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Nam nec ante. Sed lacinia, urna non tincidunt mattis, tortor neque adipiscing diam, a cursus ipsum ante quis turpis. Nulla facilisi. Ut fringilla. Suspendisse potenti. Nunc feugiat mi a tellus consequat imperdiet. Vestibulum sapien. Proin quam. Etiam ultrices. Suspendisse in justo eu magna luctus suscipit. 
-                </p>
-            </section>
-            <section id="two">
-                <span class="icon" aria-hidden="true">M</span><h2>Heading 2 - Section Two</h2>
-                <picture>
-                    <source media="(min-width: 1380px)" srcset="https://via.placeholder.com/300x300.png">
-                    <source media="(max-width: 1380px) and (min-width: 620px)" srcset="https://via.placeholder.com/200x200.png">
-                    <source media="(max-width: 620px)" srcset="https://via.placeholder.com/500x150.png">
-                    <img src="https://via.placeholder.com/150x150.png" alt="placeholder">
-                </picture>
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur sodales ligula in libero. 
-                </p>
-                <p>
-                    Sed dignissim lacinia nunc. Curabitur tortor. Pellentesque nibh. Aenean quam. In scelerisque sem at dolor. Maecenas mattis. Sed convallis tristique sem. Proin ut ligula vel nunc egestas porttitor. Morbi lectus risus, iaculis vel, suscipit quis, luctus non, massa. Fusce ac turpis quis ligula lacinia aliquet. Mauris ipsum. Nulla metus metus, ullamcorper vel, tincidunt sed, euismod in, nibh. Quisque volutpat condimentum velit. 
-                </p>
-                <p>
-                    Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Nam nec ante. Sed lacinia, urna non tincidunt mattis, tortor neque adipiscing diam, a cursus ipsum ante quis turpis. Nulla facilisi. Ut fringilla. Suspendisse potenti. Nunc feugiat mi a tellus consequat imperdiet. Vestibulum sapien. Proin quam. Etiam ultrices. Suspendisse in justo eu magna luctus suscipit. 
-                </p>
-            </section>
-            <section id="three">
-                <span class="icon" aria-hidden="true">M</span><h2>Heading 2 - Section Three</h2>
-                <p>
-                    Sed dignissim lacinia nunc. Curabitur tortor. Pellentesque nibh. Aenean quam. In scelerisque sem at dolor. Maecenas mattis. Sed convallis tristique sem. Proin ut ligula vel nunc egestas porttitor. Morbi lectus risus, iaculis vel, suscipit quis, luctus non, massa. Fusce ac turpis quis ligula lacinia aliquet. Mauris ipsum. Nulla metus metus, ullamcorper vel, tincidunt sed, euismod in, nibh. Quisque volutpat condimentum velit. 
-                </p>
-            </section>
-            <section id="four">
-                <span class="icon" aria-hidden="true">M</span><h2>Heading 2 - Section Four</h2>
-                <p>
-                    Sed dignissim lacinia nunc. Curabitur tortor. Pellentesque nibh. Aenean quam. In scelerisque sem at dolor. Maecenas mattis. Sed convallis tristique sem. Proin ut ligula vel nunc egestas porttitor. Morbi lectus risus, iaculis vel, suscipit quis, luctus non, massa. Fusce ac turpis quis ligula lacinia aliquet. Mauris ipsum. Nulla metus metus, ullamcorper vel, tincidunt sed, euismod in, nibh. Quisque volutpat condimentum velit. 
-                </p>
-            </section>
-            <section id="five">
-                <span class="icon" aria-hidden="true">M</span><h2>Heading 2 - Section Five</h2>
-                <p>
-                    Sed dignissim lacinia nunc. Curabitur tortor. Pellentesque nibh. Aenean quam. In scelerisque sem at dolor. Maecenas mattis. Sed convallis tristique sem. Proin ut ligula vel nunc egestas porttitor. Morbi lectus risus, iaculis vel, suscipit quis, luctus non, massa. Fusce ac turpis quis ligula lacinia aliquet. Mauris ipsum. Nulla metus metus, ullamcorper vel, tincidunt sed, euismod in, nibh. Quisque volutpat condimentum velit. 
-                </p>
-            </section>
-            <section id="six">
-                <span class="icon" aria-hidden="true">M</span><h2>Heading 2 - Section Six</h2>
-                <p>
-                    Sed dignissim lacinia nunc. Curabitur tortor. Pellentesque nibh. Aenean quam. In scelerisque sem at dolor. Maecenas mattis. Sed convallis tristique sem. Proin ut ligula vel nunc egestas porttitor. Morbi lectus risus, iaculis vel, suscipit quis, luctus non, massa. Fusce ac turpis quis ligula lacinia aliquet. Mauris ipsum. Nulla metus metus, ullamcorper vel, tincidunt sed, euismod in, nibh. Quisque volutpat condimentum velit. 
-                </p>
-            </section>
-            <section id="seven">
-                <span class="icon" aria-hidden="true">M</span><h2>Heading 2 - Section Seven</h2>
-                <picture>
-                    <source media="(min-width: 1380px)" srcset="https://via.placeholder.com/300x300.png">
-                    <source media="(max-width: 1380px) and (min-width: 620px)" srcset="https://via.placeholder.com/200x200.png">
-                    <source media="(max-width: 620px)" srcset="https://via.placeholder.com/500x150.png">
-                    <img src="https://via.placeholder.com/150x150.png" alt="placeholder">
-                </picture>
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur sodales ligula in libero. 
-                </p>
-                <p>
-                    Sed dignissim lacinia nunc. Curabitur tortor. Pellentesque nibh. Aenean quam. In scelerisque sem at dolor. Maecenas mattis. Sed convallis tristique sem. Proin ut ligula vel nunc egestas porttitor. Morbi lectus risus, iaculis vel, suscipit quis, luctus non, massa. Fusce ac turpis quis ligula lacinia aliquet. Mauris ipsum. Nulla metus metus, ullamcorper vel, tincidunt sed, euismod in, nibh. Quisque volutpat condimentum velit. 
-                </p>
-                <p>
-                    Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Nam nec ante. Sed lacinia, urna non tincidunt mattis, tortor neque adipiscing diam, a cursus ipsum ante quis turpis. Nulla facilisi. Ut fringilla. Suspendisse potenti. Nunc feugiat mi a tellus consequat imperdiet. Vestibulum sapien. Proin quam. Etiam ultrices. Suspendisse in justo eu magna luctus suscipit. 
-                </p>
-            </section>
-            <section id="eight">
-                <span class="icon" aria-hidden="true">M</span><h2>Heading 2 - Section Eight</h2>
-                <picture>
-                    <source media="(min-width: 1380px)" srcset="https://via.placeholder.com/300x300.png">
-                    <source media="(max-width: 1380px) and (min-width: 620px)" srcset="https://via.placeholder.com/200x200.png">
-                    <source media="(max-width: 620px)" srcset="https://via.placeholder.com/500x150.png">
-                    <img src="https://via.placeholder.com/150x150.png" alt="placeholder">
-                </picture>
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur sodales ligula in libero. 
-                </p>
-                <p>
-                    Sed dignissim lacinia nunc. Curabitur tortor. Pellentesque nibh. Aenean quam. In scelerisque sem at dolor. Maecenas mattis. Sed convallis tristique sem. Proin ut ligula vel nunc egestas porttitor. Morbi lectus risus, iaculis vel, suscipit quis, luctus non, massa. Fusce ac turpis quis ligula lacinia aliquet. Mauris ipsum. Nulla metus metus, ullamcorper vel, tincidunt sed, euismod in, nibh. Quisque volutpat condimentum velit. 
-                </p>
-                <p>
-                    Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Nam nec ante. Sed lacinia, urna non tincidunt mattis, tortor neque adipiscing diam, a cursus ipsum ante quis turpis. Nulla facilisi. Ut fringilla. Suspendisse potenti. Nunc feugiat mi a tellus consequat imperdiet. Vestibulum sapien. Proin quam. Etiam ultrices. Suspendisse in justo eu magna luctus suscipit. 
-                </p>
-            </section>
-        </main>
-        <footer>
-            <span class="icon" aria-hidden="true">T</span><small>Copyright 2021 - For Educational Purposes Online</small>
-        </footer>
-    </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="Civic Lens is an independent news organization committed to unbiased reporting, investigative journalism, and truth-driven storytelling.">
+  <meta name="author" content="Gabriel Holmquist">
+
+<!-- ADD Open Graph Meta for title, description, image, url, type -->
+  <meta property="og:title" content="See Clearly. Know Deeply. Act Justly.">
+  <meta property="og:description" content="Civic Lens is an independent news organization committed to unbiased reporting, investigative journalism, and truth-driven storytelling.">
+  <meta property="og:image" content="images/Voter_Breaking-News.png">
+  <meta property="og:url" content="https://andrea-asu-2026.github.io/civic-lens/">
+  <meta property="og:type" content="website">
+
+<!-- ADD link to stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <title>Civic Lens</title>
+</head>
+
+<body>
+<!-- ADD semantic and validated HTML -->
+<!-- ADD skip to main content -->
+<a href="#main-content" id="skip">Skip to main content</a>
+
+    <button id="theme-toggle" aria-label="Toggle light/dark mode">
+      <svg width="35px" height="35px" version="1.1" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <defs><clipPath id="a"><path d="m18.512 18.512h62.977v62.977h-62.977z"/></clipPath></defs>
+        <g clip-path="url(#a)"><path d="m65.098 68.164c-9.2812 7.7266-23.09 7.2422-31.797-1.4648-8.707-8.7031-9.1953-22.516-1.4648-31.793 0.74609-0.89844 2.1016-0.96875 2.9258-0.14453l30.473 30.477c0.82422 0.82422 0.75391 2.1797-0.13672 2.9258m7.168-40.43c-12.297-12.297-32.234-12.297-44.531 0-12.297 12.301-12.297 32.234 0 44.531s32.234 12.297 44.531 0 12.297-32.23 0-44.531" fill="#333" fill-rule="evenodd"/></g>
+      </svg>
+    </button>
+
+    <header>
+      
+      <div id="headerTitle">
+
+      <h1>Civic Lens</h1>
+      <p class="tagline">See Clearly. Know Deeply. Act Justly.</p>
+      
+      </div>
+        
+       <div id="headerContent">
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <input type="checkbox" id="menu-toggle" hidden>
+        <label for="menu-toggle" class="menu-button">Menu</label>
+        
+        <ul class="menu">
+          <li><a href="#breaking-news">Breaking News</a></li>
+          <li><a href="#featured-aticles">Featured Articles</a></li>
+          <li><a href="#alerts">Alerts</a></li>
+          <li><a href="#social">Social</a></li>
+        </ul>
+        
+      </nav>
+
+      </div>
+      </header>
+
+      
+      <main id="main-content">
+
+        <section id="welcome">
+          <h2>Welcome to Civic Lens</h2>
+          <p>We are an independent news organization dedicated to unbiased reporting, investigative journalism, and truth-driven storytelling. At Civic Lens, our mission is to expose the facts, amplify marginalized voices, and shine light on the systems that shape our society.</p>
+          <blockquote class="tagline">“We don't follow the narrative. We follow the facts.”</blockquote>
+        </section>
+      
+      <section id="breaking-news">
+      <h2>Breaking News</h2>
+      <div id="breaking-news-grid">
+        <section>
+        <h3>Federal Investigation Launched into Water Mismanagement in the Southwest</h3>
+        <p>The Department of Justice has announced a full investigation into decades of water distribution practices affecting tribal lands and rural communities.</p>
+        <video src="videos/water-management.mp4" controls preload="auto"></video>
+        </section>
+
+        <section>
+        <h3>Voter Suppression Bill Faces Pushback in State Supreme Court</h3>
+        <p>Civil rights advocates argue that the bill disenfranchises thousands of voters and potential voters of color and those in rural areas of the country.</p>
+        <video src="videos/voter-suppression.mp4" controls preload="auto"></video>
+        </section>
+      
+        </div>
+      </section>  
+
+      <section id="featuredArticles">
+        <h2>Featured Articles</h2>
+        
+        <div id="featuredArticlesGrid">
+          <section>
+            <h3>The Cost of Silence: Whistleblower Stories from Inside Tech Giants</h3>
+             <p>Former employees speak out about ethical breaches in data privacy and surveillance.</p>
+          </section>
+
+          <section>
+            <h3>Unequal Justice: How Bail Systems Harm the Poor</h3>
+            <p>An investigative series on cash bail and its disproportionate impact.</p>
+          </section>
+
+          <section>
+            <h3>Invisible Work: The Lives of Migrant Caregivers</h3>
+            <p>Humanizing the labor that keeps households and economies afloat.</p>
+          </section>
+
+          <section>
+            <h3>Redlined Still: A New Map of Modern-Day Housing Discrimination</h3>
+            <p>Data visualization showing systemic inequality in real estate today.</p>
+          </section>
+
+          <section>
+            <h3>Climate Injustice: Who Pays for Pollution?</h3>
+            <p>Communities of color bear the brunt of environmental damage.</p>
+          </section>
+        
+          <section>
+            <h3>Teaching Under Fire: The Fight for Inclusive Education</h3>
+            <p>Teachers navigate book bans, curriculum restrictions, and culture wars.</p>
+          </section>
+
+          <section>
+            <h3>Food Deserts and Corporate Abandonment</h3>
+            <p>Why access to nutrition is a zip code lottery.</p>
+          </section>
+        
+          <section>
+            <h3>Policing Mental Health: A Broken Response System</h3>
+            <p>Examining police interactions with those in crisis.</p>
+          </section>
+        
+          <section>
+            <h3>The Disinformation Economy</h3>
+            <p>Tracing profit motives behind fake news empires.</p>
+          </section>
+
+          <section>
+            <h3>Facing the Algorithm: AI and Racial Bias</h3>
+            <p>The coded inequalities that shape our lives.</p>
+          </section>
+
+          <section>
+             <h3>The Voting Maze</h3>
+             <p>A guide to understanding your rights amid changing laws.</p>
+          </section>
+
+          <section>
+             <h3>After the Cameras Leave: Long-Term Crisis Recovery</h3>
+             <p>Rebuilding trust and infrastructure in disaster-hit communities.</p>
+          </section>
+        </div>
+      </section>
+      
+   
+      <section id="alerts"> 
+        
+      <h2>Stay Informed. Stay Empowered.</h2>
+        
+       <p>Receive text messages with the news you want to know.</p>
+        
+        <div id="alertsForm">
+          
+          <form action="https://wp.zybooks.com/form-viewer.php" method="POST">
+            
+            <div class="nameMobileGroup">
+            <label for="fullName">Name<span aria-hidden="true" class="required">*</span></label>
+            <input type="text" id="fullName" name="fullName" required>
+            </div> 
+              
+            <div class="nameMobileGroup">
+            <label for="phone">Mobile<span aria-hidden="true" class="required">*</span></label>
+            <input type="tel" id="phone" name="phone" required>
+            </div>
+              
+            <fieldset>
+              
+              <legend>Notification preference<span aria-hidden="true" class="required">*</span></legend>  
+           
+              <div class="checkbox">
+              <input type="checkbox" id="breakingNewsPreference" name="notificationPreferences" value="breakingNews">
+              <label for="breakingNewsPreference">Breaking News</label>
+              </div>
+              
+              <div class="checkbox">
+              <input type="checkbox" id="politics" name="notificationPreferences" value="politics">
+              <label for="politics">Politics</label>
+              </div>
+              
+              <div class="checkbox">
+              <input type="checkbox" id="weather" name="notificationPreferences" value="weather">
+              <label for="weather">Weather</label>
+              </div>
+              
+              <div class="checkbox">
+              <input type="checkbox" id="sports" name="notificationPreferences" value="sports">
+              <label for="sports">Sports</label>
+              </div>
+              
+              <div class="checkbox">  
+              <input type="checkbox" id="entertainment" name="notificationPreferences" value="entertainment">
+              <label for="entertainment">Entertainment</label>
+              </div>
+              
+              <div class="checkbox">
+              <input type="checkbox" id="world" name="notificationPreferences" value="world">
+              <label for="world">World</label>
+              </div>
+              
+              <div class="checkbox">
+              <input type="checkbox" id="financial" name="notificationPreferences" value="financial">
+              <label for="financial">Financial</label>
+              </div>
+         
+             </fieldset>
+               
+          <input type="submit" id="subscribe" name="subscribe" value="Subscribe">
+
+        </form>
+              
+        </div>
+      </section>
+    </main>  
+
+    <footer>
+      
+  
+      <div id="social">
+        
+        <h2>Follow Us</h2>
+        
+          <div>
+            <a href="#">Twitter/X</a>
+             <a href="#">Instagram</a>
+             <a href="#">YouTube</a>
+             <a href="#">TikTok</a>
+             <a href="#">LinkedIn</a>
+           </div>
+        
+            <small>&copy; 2025 Civic Lens. All rights reserved.</small>
+        
+       </div> 
+     </footer>  
+     
+  <script>
+    const toggleButton = document.getElementById('theme-toggle');
+  
+    toggleButton.addEventListener('click', () => {
+      const body = document.body;
+  
+      // Toggle manually between light and dark mode
+      if (body.classList.contains('dark-mode')) {
+        body.classList.remove('dark-mode');
+        body.classList.add('light-mode');
+      } else if (body.classList.contains('light-mode')) {
+        body.classList.remove('light-mode');
+        body.classList.add('dark-mode');
+      } else {
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        body.classList.add(prefersDark ? 'light-mode' : 'dark-mode');
+      }
+    });
+  </script>
+</body>
 </html>
